@@ -9,8 +9,9 @@ import Typography from '@mui/material/Typography';
 import Snackbar from '@mui/material/Snackbar';
 import Carlist from './Carlist';
 
-const API_URL =
-  import.meta.env.VITE_API_URL || 'https://backend-lab15.onrender.com';
+const API_URL = (
+  import.meta.env.VITE_API_URL || 'http://13.239.41.0:8085'
+).replace(/\/+$/, '');
 
 type User = {
   username: string;

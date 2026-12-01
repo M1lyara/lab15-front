@@ -2,7 +2,7 @@ import axios, { AxiosRequestConfig } from 'axios';
 import { Car, CarEntry, CarResponse } from '../types';
 
 const API_URL = (
-  import.meta.env.VITE_API_URL || 'https://backend-lab15.onrender.com'
+  import.meta.env.VITE_API_URL || 'http://13.239.41.0:8085'
 ).replace(/\/+$/, '');
 
 const normalizeApiUrl = (url: string): string => {
